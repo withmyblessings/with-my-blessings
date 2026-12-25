@@ -8,7 +8,7 @@ This is the register of every released Ice Vessels design: hollow clear-ice eggs
 ## Dates and copies
 
 - First published: 25 Dec 2026 at https://github.com/withmyblessings/with-my-blessings
-- Archive: the permanent copy at Zenodo, with its own date and number (DOI), is added here once it is made
+- Archive: https://doi.org/10.5281/zenodo.25628324
 - Snapshot: the saved page at the Internet Archive is added here once it is made
 
 ## The designs in pictures

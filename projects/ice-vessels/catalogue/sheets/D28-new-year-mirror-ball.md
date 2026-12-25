@@ -4,7 +4,7 @@
 - Product: Piece of ice, drinking vessel and beverage container (hollow ice ball), and every other product named under Published for
 - Locarno classes: main classes 01-01, 07-01, 07-10, 09-01, 09-03 and 09-05; all 32 classes, 135 subclasses, are listed under Published for (WIPO's Locarno Classification, 16th edition, in force from 1 Jan 2027; the 15th edition has the same subclass numbers; checked 23 Dec 2026)
 - Designed: Fri 25 Dec 2026 · This version: D, Fri 25 Dec 2026 · Stage: CAD
-- First published: 25 Dec 2026 at https://github.com/withmyblessings/with-my-blessings · Archive: [see the front page](../README.md#dates-and-copies) · Snapshot: [see the front page](../README.md#dates-and-copies)
+- First published: 25 Dec 2026 at https://github.com/withmyblessings/with-my-blessings · Archive: https://doi.org/10.5281/zenodo.25628324 · Snapshot: [see the front page](../README.md#dates-and-copies)
 
 ## Views
 
@@ -125,7 +125,7 @@ This design is published as the look of a piece of ice, a drinking vessel and a 
 - Class 32, patterns and graphics: 32-01 surface pattern, ornamentation, graphic design, graphic symbol, logo.
 
 ## Files
-No print files are released for this design yet (concept renders or ice model only).
+Print files (STL) for this design: 2, to be added in a later release.
 Views: catalogue/views/D28-fig-1.jpg, catalogue/views/D28-fig-2.jpg, catalogue/views/D28-fig-3.jpg, catalogue/views/D28-fig-4.jpg, catalogue/views/D28-fig-5.jpg, catalogue/views/D28-fig-6.jpg, catalogue/views/D28-fig-7.jpg, catalogue/views/D28-fig-8.jpg, catalogue/views/D28-fig-9.jpg, catalogue/views/D28-fig-10.jpg, catalogue/views/D28-fig-11.jpg, catalogue/views/D28-fig-12.jpg, catalogue/views/D28-fig-13.jpg, catalogue/views/D28-fig-14.jpg, catalogue/views/D28-fig-15.jpg, catalogue/views/D28-fig-16.jpg, catalogue/views/D28-fig-17.jpg, catalogue/views/D28-fig-18.jpg, catalogue/views/D28-fig-19.jpg, catalogue/views/D28-fig-20.jpg, catalogue/views/D28-fig-21.jpg.
 The script that draws the views: [cad/scripts/make_register.py](../../cad/scripts/make_register.py).
 

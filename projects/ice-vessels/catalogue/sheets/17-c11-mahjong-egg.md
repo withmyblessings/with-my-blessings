@@ -4,7 +4,7 @@
 - Product: Piece of ice, drinking vessel and beverage container (hollow ice egg), and every other product named under Published for
 - Locarno classes: main classes 01-01, 07-01, 07-10, 09-01, 09-03 and 09-05; all 32 classes, 135 subclasses, are listed under Published for (WIPO's Locarno Classification, 16th edition, in force from 1 Jan 2027; the 15th edition has the same subclass numbers; checked 23 Dec 2026)
 - Designed: Thu 29 Oct 2026 · This version: 17-c11, Thu 29 Oct 2026 · Stage: rendered
-- First published: 25 Dec 2026 at https://github.com/withmyblessings/with-my-blessings · Archive: [see the front page](../README.md#dates-and-copies) · Snapshot: [see the front page](../README.md#dates-and-copies)
+- First published: 25 Dec 2026 at https://github.com/withmyblessings/with-my-blessings · Archive: https://doi.org/10.5281/zenodo.25628324 · Snapshot: [see the front page](../README.md#dates-and-copies)
 
 ## Views
 

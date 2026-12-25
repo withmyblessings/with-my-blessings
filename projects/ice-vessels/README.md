@@ -16,7 +16,7 @@ Still to come: step by step guides in pictures for the moulds, the machines and 
 
 ## Yours to use
 
-Copy it, make it, change it and sell it, for a home bar or a factory. Nobody has to ask, pay or give credit. See the [CC0 licence](../../LICENSE) and the [pledge](../../PLEDGE.md): no patents, no registered designs, now or later. Please don't register or patent any of it either. Every sheet is dated, so anyone can show that the design was already public.
+Copy it, make it, change it and sell it, for a home bar or a factory. Nobody has to ask, pay or give credit. See the [CC0 licence](../../LICENSE) and the [pledge](../../PLEDGE.md): no patents, no registered designs, now or later. Please don't register or patent any of it either. Every sheet is dated, so anyone can show that the design was already public. Version 1.0 is also kept by Zenodo, an independent archive, with its own date and number: [10.5281/zenodo.25628324](https://doi.org/10.5281/zenodo.25628324).
 
 ## Before you make one
 
